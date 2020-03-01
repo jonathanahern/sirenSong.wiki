@@ -1,1 +1,1 @@
-I will mostly be using vanilla **JavaScript**, **HTML**, and **CSS**. To retrieve voice input and analysis, however, I will use **MediaRecorder** and **AudioContext**, both generic Web APIs.
+I will mostly be using vanilla **JavaScript**, **HTML**, and **CSS** to display the square animations and colors. To retrieve voice input and analysis, however, I will use **MediaRecorder** and **AudioContext**, both generic Web APIs.
