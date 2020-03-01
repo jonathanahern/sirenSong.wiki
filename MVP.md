@@ -1,6 +1,11 @@
-Binary Love Story is a dating sim between you and your computer. Unfortunately, your computer can only understand meaning from the tone and volume of your voice and it can only speak to you through square herd movement and colors. Learn to communicate with your computer and fall in love over and over again.
+Binary Love Story is a dating sim between you and your computer made up up simple animated squares and voice analysis.
 
 ### Features
 1. Voice recognition of volume and pitch
 2. Convey 8 different signals/emotions through square movement and color
 3. Create game/story/date
+
+### Bonus
+1. Random story/game based on opening line.
+2. Port to mobile and web.
+3. Give actual url.
